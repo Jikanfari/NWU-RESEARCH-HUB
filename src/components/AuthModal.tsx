@@ -436,7 +436,7 @@ export function AuthModal({
                 required
                 value={registrationNumber}
                 onChange={(e) => setRegistrationNumber(e.target.value)}
-                placeholder={regConfig?.example || 'NWU/FCT/21/1042'}
+                placeholder={regConfig?.example || 'UG22SEN1010'}
                 className="w-full px-3 py-2 text-sm font-mono border border-slate-300 rounded-lg focus:outline-none focus:border-emerald-800"
               />
               {regConfig && (
@@ -755,7 +755,7 @@ export function AuthModal({
                   required
                   value={registrationNumber}
                   onChange={(e) => setRegistrationNumber(e.target.value)}
-                  placeholder={regConfig?.example || 'NWU/FCT/21/1042'}
+                  placeholder={regConfig?.example || 'UG22SEN1010'}
                   className="w-full px-3 py-2 text-sm font-mono border border-slate-300 rounded-lg"
                 />
                 {regConfig && (

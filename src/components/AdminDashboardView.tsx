@@ -107,18 +107,19 @@ export function AdminDashboardView({
 
   // Registration format state
   const [regRegex, setRegRegex] = useState(
-    bootstrap?.registrationNumberConfig.regex || '^NWU/(FCT|FSC|FSS|FHM|FLW|FED)/[0-9]{2}/[0-9]{4}$',
+    bootstrap?.registrationNumberConfig.regex || '^UG[0-9]{2}[A-Z]{2,5}[0-9]{3,5}$',
   );
   const [regDesc, setRegDesc] = useState(
-    bootstrap?.registrationNumberConfig.formatDescription || '',
+    bootstrap?.registrationNumberConfig.formatDescription ||
+      'UG + 2-digit year + programme code + serial number (e.g., UG22SEN1010)',
   );
   const [regExample, setRegExample] = useState(
-    bootstrap?.registrationNumberConfig.example || 'NWU/FCT/21/1042',
+    bootstrap?.registrationNumberConfig.example || 'UG22SEN1010',
   );
   const [allowReg, setAllowReg] = useState(
     bootstrap?.registrationNumberConfig.allowStudentRegistration ?? true,
   );
-  const [testRegSample, setTestRegSample] = useState('NWU/FCT/21/1042');
+  const [testRegSample, setTestRegSample] = useState('UG22SEN1010');
 
   // Academic structure forms
   const [newFacultyName, setNewFacultyName] = useState('');

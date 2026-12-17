@@ -42,9 +42,9 @@ export async function getRegNumberConfig(): Promise<RegNumberConfig> {
     return rows[0].value as RegNumberConfig;
   }
   return {
-    regex: '^NWU/(FCT|FSC|FSS|FHM|FLW|FED)/[0-9]{2}/[0-9]{4}$',
-    formatDescription: 'NWU/<FACULTY_CODE>/<YY>/<4-DIGIT_SERIAL> (e.g., NWU/FCT/21/1042)',
-    example: 'NWU/FCT/21/1042',
+    regex: '^UG[0-9]{2}[A-Z]{2,5}[0-9]{3,5}$',
+    formatDescription: 'UG + 2-digit year + programme code + serial number (e.g., UG22SEN1010)',
+    example: 'UG22SEN1010',
     allowStudentRegistration: true,
   };
 }

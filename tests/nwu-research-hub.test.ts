@@ -35,11 +35,12 @@ test('Session token signing and verification', () => {
 });
 
 test('Registration-number validation regex behavior', () => {
-  const regex = new RegExp('^NWU/(FCT|FSC|FSS|FHM|FLW|FED)/[0-9]{2}/[0-9]{4}$', 'i');
-  assert.equal(regex.test('NWU/FCT/21/1042'), true);
-  assert.equal(regex.test('NWU/FSC/22/0019'), true);
-  assert.equal(regex.test('INVALID/21/1042'), false);
-  assert.equal(regex.test('NWU/FCT/2021/1042'), false);
+  const regex = new RegExp('^UG[0-9]{2}[A-Z]{2,5}[0-9]{3,5}$', 'i');
+  assert.equal(regex.test('UG22SEN1010'), true);
+  assert.equal(regex.test('UG21CSC1042'), true);
+  assert.equal(regex.test('NWU/FCT/21/1042'), false);
+  assert.equal(regex.test('UG2022SEN1010'), false);
+  assert.equal(regex.test('BAD-REG-123'), false);
 });
 
 test('Storage path confinement blocks traversal characters', () => {

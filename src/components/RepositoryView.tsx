@@ -1417,7 +1417,7 @@ export function RepositoryView({
                     type="text"
                     value={uploadRegNo}
                     onChange={(e) => setUploadRegNo(e.target.value)}
-                    placeholder="NWU/FCT/21/1042"
+                    placeholder="UG22SEN1010"
                     className="w-full px-3 py-2 text-sm font-mono border border-slate-300 rounded-lg"
                   />
                 </div>

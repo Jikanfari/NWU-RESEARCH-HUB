@@ -51,9 +51,9 @@ const SOCIAL_TEMPLATE: ChapterTemplateItem[] = [
 ];
 
 const DEFAULT_REG_CONFIG: RegNumberConfig = {
-  regex: '^NWU/(FCT|FSC|FSS|FHM|FLW|FED)/[0-9]{2}/[0-9]{4}$',
-  formatDescription: 'NWU/<FACULTY_CODE>/<YY>/<4-DIGIT_SERIAL> (e.g., NWU/FCT/21/1042)',
-  example: 'NWU/FCT/21/1042',
+  regex: '^UG[0-9]{2}[A-Z]{2,5}[0-9]{3,5}$',
+  formatDescription: 'UG + 2-digit year + programme code + serial number (e.g., UG22SEN1010)',
+  example: 'UG22SEN1010',
   allowStudentRegistration: true,
 };
 
@@ -61,7 +61,7 @@ const SAMPLE_PAPERS = [
   {
     title: 'Design and Evaluation of an AutomatedHausa-English Academic Document Summarization Pipeline for Nigerian University Archives',
     authorName: 'Amina Bello Abdullahi (Sample)',
-    regNo: 'NWU/FCT/20/1014',
+    regNo: 'UG20CSC1014',
     deptCode: 'CSC',
     year: 2024,
     supervisor: 'Dr. Ibrahim Musa Danjuma',
@@ -92,7 +92,7 @@ Limitations include lack of standardized Hausa STEM glossaries and reliance on c
   {
     title: 'Machine Learning Intrusion Detection for Campus Area Wireless Networks: A Case Study of Northwest University, Kano',
     authorName: 'Sadiq Umar Farouk (Sample)',
-    regNo: 'NWU/FCT/20/1089',
+    regNo: 'UG20CYB1089',
     deptCode: 'CYB',
     year: 2024,
     supervisor: 'Prof. Halima Lawal Kurfi',
@@ -120,7 +120,7 @@ Because TLS 1.3 encrypts application payloads, flow-header models cannot inspect
   {
     title: 'Micro-Grid Solar PV Sizing and Load Forecasting for Academic Laboratories in Semi-Arid Northern Nigeria',
     authorName: 'Zainab Garba Tijjani (Sample)',
-    regNo: 'NWU/FCT/19/0842',
+    regNo: 'UG19SEN0842',
     deptCode: 'SEN',
     year: 2023,
     supervisor: 'Dr. Kabiru Ahmad Sani',
@@ -145,7 +145,7 @@ Data collection relied on manual clamp-meter audits rather than continuous IoT t
   {
     title: 'Impact of Digital Financial Inclusion on Micro-Enterprise Growth in Kano Metropolis',
     authorName: 'Yusuf Ibrahim Bichi (Sample)',
-    regNo: 'NWU/FSS/20/2031',
+    regNo: 'UG20ECO2031',
     deptCode: 'ECO',
     year: 2024,
     supervisor: 'Dr. Fatima Aliyu Dantata',
@@ -169,7 +169,7 @@ Self-reported revenue figures introduce recall bias. Future research should use 
   {
     title: 'Phytochemical Screening and Antimicrobial Efficacy of Moringa oleifera Extracts Against Clinical Isolates in Kano',
     authorName: 'Hauwa Muhammad Koki (Sample)',
-    regNo: 'NWU/FSC/20/1519',
+    regNo: 'UG20BIO1519',
     deptCode: 'BIO',
     year: 2025,
     supervisor: 'Prof. Abubakar Shehu Ringim',
