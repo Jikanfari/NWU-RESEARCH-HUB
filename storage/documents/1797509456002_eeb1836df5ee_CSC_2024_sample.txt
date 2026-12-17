@@ -1,0 +1,27 @@
+Design and Evaluation of an AutomatedHausa-English Academic Document Summarization Pipeline for Nigerian University Archives
+Author: Amina Bello Abdullahi (Sample) (NWU/FCT/20/1014)
+Supervisor: Dr. Ibrahim Musa Danjuma
+Academic Year: 2024
+
+ABSTRACT
+University repositories in Northern Nigeria preserve thousands of undergraduate and postgraduate theses in static PDF formats that remain difficult to query across bilingual academic contexts. This study designed and evaluated a transformer-assisted extraction and summarization pipeline tailored for Northwest University, Kano research archives. Using 120 anonymized computer science and humanities abstracts, the system achieved a 41% reduction in literature screening time among final-year students. Key limitations included scarcity of annotated Hausa technical corpora and noisy optical character recognition on scanned legacy theses.
+
+CHAPTER ONE: INTRODUCTION
+1.1 Background of the Study
+Academic repositories serve as the institutional memory of universities, preserving empirical investigations conducted by undergraduate and postgraduate scholars. At Northwest University, Kano, thousands of final-year projects are submitted annually, yet many remain locked in physical binders or unindexed PDF files.
+1.2 Problem Statement
+Students beginning their final-year research spend excessive time manually reading dozens of past theses to determine whether a proposed problem has already been investigated, and legacy scanned documents lack semantic indexing.
+1.3 Aim and Objectives
+The aim of this project is to design and evaluate an automated bilingual academic summarization pipeline. Specific objectives are: (1) extract clean text from PDF and DOCX thesis submissions, (2) evaluate extractive and abstractive summarization quality on Nigerian institutional theses, and (3) measure literature screening efficiency with 40 final-year students.
+
+CHAPTER TWO: LITERATURE REVIEW
+Prior repository systems such as DSpace and EPrints focus on metadata cataloging (Author, Year, Department) without deep semantic summarization. Recent studies on low-resource African languages emphasize the gap in domain-specific Hausa academic terminology.
+
+CHAPTER THREE: METHODOLOGY
+We collected 120 sample thesis chapters across Computer Science and Humanities at NWU Kano. Text extraction combined pdf-parse and optical fallback, followed by structured section segmentation (Problem, Objectives, Methodology, Findings, Limitations).
+
+CHAPTER FOUR: RESULTS AND DISCUSSION
+Participants in the evaluation cohort reduced literature triage time by 41% compared to manual keyword browsing. However, accuracy degraded on multi-column scanned tables and older dot-matrix printed appendices.
+
+CHAPTER FIVE: CONCLUSION AND RECOMMENDATIONS
+Limitations include lack of standardized Hausa STEM glossaries and reliance on clean text layers in uploaded PDFs. Future research should investigate optical character recognition (OCR) pipelines for pre-2018 physical archives and cross-departmental citation linking.

@@ -1,0 +1,6 @@
+{
+  "name": "NWU Research Hub",
+  "description": "AI-assisted university research repository, academic writing workspace, and project supervision platform for Northwest University, Kano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

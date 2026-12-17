@@ -1,0 +1,24 @@
+Machine Learning Intrusion Detection for Campus Area Wireless Networks: A Case Study of Northwest University, Kano
+Author: Sadiq Umar Farouk (Sample) (NWU/FCT/20/1089)
+Supervisor: Prof. Halima Lawal Kurfi
+Academic Year: 2024
+
+ABSTRACT
+Campus Wi-Fi infrastructures face recurring ARP spoofing, credential stuffing, and unauthorized port scanning attacks during peak examination and registration periods. This thesis evaluates lightweight supervised intrusion detection models (Random Forest, Gradient Boosted Trees, and Logistic Regression) trained on anonymized NWU campus flow telemetry alongside the CIC-IDS2017 benchmark. Random Forest achieved 97.4% detection accuracy with a 1.2% false-positive rate in offline evaluation. The study notes limitations in detecting encrypted zero-day payload anomalies and recommends deploying automated alert triage within university ICT NOC dashboards.
+
+CHAPTER ONE: INTRODUCTION
+1.1 Background
+University campus networks support thousands of concurrent student devices, learning portals, and administrative systems. At Northwest University, Kano, rapid growth in wireless access points has expanded the attack surface for rogue access points and denial-of-service floods.
+1.2 Problem Statement
+Signature-based firewalls fail to detect behavioral anomalies such as slow-rate brute-force attempts against student portals.
+1.3 Objectives
+(1) Profile normal vs anomalous campus flow patterns, (2) train and compare Random Forest and Gradient Boosted classifiers, and (3) minimize false positives during high-concurrency course registration.
+
+CHAPTER THREE: METHODOLOGY
+NetFlow headers were captured over 14 days from a mirrored lab subnet and combined with CIC-IDS2017 features. Feature selection used mutual information ranking across 24 packet-timing and byte-ratio attributes.
+
+CHAPTER FOUR: FINDINGS
+Random Forest attained 97.4% accuracy and 0.96 F1-score on known scan and DoS traffic, outperforming Logistic Regression (88.1%). Model inference latency averaged 4.3 ms per flow window.
+
+CHAPTER FIVE: LIMITATIONS AND RECOMMENDATIONS
+Because TLS 1.3 encrypts application payloads, flow-header models cannot inspect malicious encrypted scripts. Future research should integrate DNS query entropy monitoring and federated threat sharing across Nigerian tertiary institutions.

@@ -1,0 +1,20 @@
+Impact of Digital Financial Inclusion on Micro-Enterprise Growth in Kano Metropolis
+Author: Yusuf Ibrahim Bichi (Sample) (NWU/FSS/20/2031)
+Supervisor: Dr. Fatima Aliyu Dantata
+Academic Year: 2024
+
+ABSTRACT
+This study examines how mobile banking, POS agent networks, and instant inter-bank transfers influence revenue stability and inventory turnover among 384 micro-enterprises in Sabon Gari, Dawanau, and Kurmi markets in Kano Metropolis. Using structured questionnaires and multiple OLS regression, mobile payment adoption showed a statistically significant positive association with monthly working-capital velocity (beta = 0.38, p < 0.01). Persistent network downtime during peak trading hours and transaction reversal delays emerged as primary constraints.
+
+CHAPTER ONE: INTRODUCTION
+Micro and small enterprises form the backbone of commercial activity in Kano Metropolis. Recent cashless policy shifts accelerated reliance on POS agents and USSD/mobile transfers.
+Problem Statement: Empirical evidence on whether transaction fees and network failures offset liquidity gains for small traders in Kano remains fragmented.
+
+CHAPTER THREE: METHODOLOGY
+A multistage stratified sample of 384 traders across three major Kano markets was surveyed. Reliability tested via Cronbach alpha (0.84) and analyzed with OLS regression controlling for trader education, business age, and initial capital.
+
+CHAPTER FOUR: FINDINGS
+Digital payment adoption correlated with 22% faster inventory restocking cycles, though 61% of respondents reported at least two unresolved failed-transfer disputes per month.
+
+CHAPTER FIVE: LIMITATIONS & RECOMMENDATIONS
+Self-reported revenue figures introduce recall bias. Future research should use longitudinal transaction diaries and evaluate fintech dispute-resolution turnaround times.

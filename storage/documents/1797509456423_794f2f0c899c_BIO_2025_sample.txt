@@ -1,0 +1,19 @@
+Phytochemical Screening and Antimicrobial Efficacy of Moringa oleifera Extracts Against Clinical Isolates in Kano
+Author: Hauwa Muhammad Koki (Sample) (NWU/FSC/20/1519)
+Supervisor: Prof. Abubakar Shehu Ringim
+Academic Year: 2025
+
+ABSTRACT
+Rising antimicrobial resistance necessitates rigorous evaluation of locally abundant medicinal flora. Aqueous and ethanolic leaf extracts of Moringa oleifera harvested in Kano State were screened for alkaloids, flavonoids, tannins, and saponins, and tested via agar well diffusion against clinical isolates of Escherichia coli and Staphylococcus aureus. Ethanolic extracts produced concentration-dependent inhibition zones up to 16.5 mm against S. aureus at 200 mg/mL. Limitations include lack of HPLC compound isolation and in-vivo toxicity profiling.
+
+CHAPTER ONE: INTRODUCTION
+Antimicrobial resistance poses a growing public health challenge in Northern Nigeria, prompting renewed scientific investigation of ethnobotanical remedies.
+
+CHAPTER THREE: MATERIALS AND METHODS
+Fresh Moringa oleifera leaves were authenticated at the NWU Herbarium, shade-dried, and extracted using Soxhlet ethanol and distilled water. Agar well diffusion assays measured inhibition zones in millimeters against standard clinical isolates.
+
+CHAPTER FOUR: RESULTS
+Ethanolic extracts exhibited stronger inhibitory activity (16.5 mm at 200 mg/mL against S. aureus) than aqueous extracts (11.2 mm), likely reflecting higher flavonoid and tannin solubility.
+
+CHAPTER FIVE: CONCLUSION AND FUTURE DIRECTIONS
+While crude extracts demonstrate promising in-vitro activity, future investigations should apply HPLC-MS fractionation to isolate active biomolecules and determine minimum bactericidal concentrations.

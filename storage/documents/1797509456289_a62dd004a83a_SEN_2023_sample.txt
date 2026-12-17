@@ -1,0 +1,21 @@
+Micro-Grid Solar PV Sizing and Load Forecasting for Academic Laboratories in Semi-Arid Northern Nigeria
+Author: Zainab Garba Tijjani (Sample) (NWU/FCT/19/0842)
+Supervisor: Dr. Kabiru Ahmad Sani
+Academic Year: 2023
+
+ABSTRACT
+Unreliable grid electricity disrupts laboratory computing and research instrumentation across Nigerian universities. This dissertation develops a software simulation and ARIMA-LSTM hybrid load forecasting tool calibrated with Kano meteorological irradiance and Harmattan dust attenuation factors. Across three NWU computing laboratories, optimal battery-inverter scheduling lowered diesel generator runtime by 63% over a 12-month simulation horizon. Limitations include absence of real-time smart-meter telemetry from older campus buildings and sensitivity to seasonal dust accumulation rates.
+
+CHAPTER ONE: INTRODUCTION
+Frequent grid outages impose high diesel operating costs on university research laboratories in Kano State.
+Problem Statement: Static solar sizing formulas ignore Harmattan dust deposition and afternoon peak cooling loads.
+Objectives: Model Kano solar irradiance degradation, forecast hourly laboratory demand, and optimize hybrid battery dispatch.
+
+CHAPTER THREE: SYSTEM DESIGN & METHODOLOGY
+Historical irradiance data for Kano (12.0022 N, 8.5920 E) was combined with laboratory equipment power logs. A Python-based discrete-time simulator compared rule-based versus predictive LSTM battery dispatch.
+
+CHAPTER FOUR: RESULTS
+Predictive scheduling reduced simulated diesel fuel consumption by 63% and extended battery state-of-health margins by avoiding deep discharges below 25% SoC.
+
+CHAPTER FIVE: LIMITATIONS & FUTURE WORK
+Data collection relied on manual clamp-meter audits rather than continuous IoT telemetry. Future studies should deploy low-cost ESP32 energy monitors across faculty blocks to validate real-time forecasts.
